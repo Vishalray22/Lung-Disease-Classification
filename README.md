@@ -120,3 +120,7 @@ present placeholder values as experimental results.
 - Review Grad-CAM examples with domain experts and evaluate explanations
   quantitatively.
 - Document dataset provenance, licensing, and responsible-use constraints.
+
+## Author
+**vishal ray**
+Educational project, not for clinical use
